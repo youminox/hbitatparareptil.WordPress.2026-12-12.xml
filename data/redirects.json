@@ -1,0 +1,2802 @@
+[
+  {
+    "source": "/hola-hablamos/",
+    "destination": "/sobre-nosotros/",
+    "reason": "Consolidar página personal a Sobre Nosotros y Metodología E-E-A-T"
+  },
+  {
+    "source": "/tipos-de-terrarios/como-hacer-un-terrario-mixto-para-reptiles/",
+    "destination": "/tipos-de-terrarios/",
+    "reason": "Poda hacia hub /tipos-de-terrarios/"
+  },
+  {
+    "source": "/tipos-de-terrarios/terrarios-de-madera-pros-y-contras/",
+    "destination": "/disenos/como-hacer-un-terrario-de-madera-resistente/",
+    "reason": "Canibalización GSC terrario de madera"
+  },
+  {
+    "source": "/tipos-de-terrarios/como-mantener-un-terrario-de-cuarentena-para-reptiles/",
+    "destination": "/salud/la-importancia-de-la-cuarentena-para-reptiles-nuevos/",
+    "reason": "Canibalización cuarentena"
+  },
+  {
+    "source": "/tipos-de-terrarios/como-mantener-un-terrario-de-clima-arido-para-reptiles/",
+    "destination": "/tipos-de-terrarios/",
+    "reason": "Poda hacia hub /tipos-de-terrarios/"
+  },
+  {
+    "source": "/tipos-de-terrarios/terrarios-de-interior-vs-exterior-diferencias-clave/",
+    "destination": "/tipos-de-terrarios/",
+    "reason": "Poda hacia hub /tipos-de-terrarios/"
+  },
+  {
+    "source": "/tipos-de-terrarios/terrarios-con-fondo-3d-como-instalar-uno/",
+    "destination": "/tipos-de-terrarios/",
+    "reason": "Poda hacia hub /tipos-de-terrarios/"
+  },
+  {
+    "source": "/tipos-de-terrarios/como-hacer-un-terrario-minimalista-para-reptiles/",
+    "destination": "/tipos-de-terrarios/",
+    "reason": "Poda hacia hub /tipos-de-terrarios/"
+  },
+  {
+    "source": "/cuidados/la-dieta-ideal-para-geckos-en-terrarios/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Canibalización GSC dieta gecko leopardo"
+  },
+  {
+    "source": "/cuidados/como-manejar-reptiles-en-terrarios-de-cuarentena/",
+    "destination": "/salud/la-importancia-de-la-cuarentena-para-reptiles-nuevos/",
+    "reason": "Canibalización cuarentena"
+  },
+  {
+    "source": "/disenos/como-construir-un-terrario-desde-cero/",
+    "destination": "/disenos/como-construir-terrario-desde-cero/",
+    "reason": "Duplicado directo construir terrario"
+  },
+  {
+    "source": "/disenos/como-disenar-un-terrario-que-imite-el-habitat-natural/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/disenos/como-construir-un-terrario-desde-cero-2/",
+    "destination": "/disenos/como-construir-terrario-desde-cero/",
+    "reason": "Eliminar sufijo -2 heredado de WP (61 imp.)"
+  },
+  {
+    "source": "/accesorios/los-mejores-sustratos-para-terrarios-de-reptiles/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Canibalización sustratos (-2 vs original)"
+  },
+  {
+    "source": "/accesorios/la-importancia-de-los-refugios-en-terrarios-de-reptiles/",
+    "destination": "/accesorios/la-importancia-de-los-escondites-en-un-terrario-de-reptiles/",
+    "reason": "Canibalización refugios y escondites"
+  },
+  {
+    "source": "/accesorios/los-mejores-termometros-para-controlar-la-temperatura-del-terrario/",
+    "destination": "/accesorios/mejores-termometros-terrarios/",
+    "reason": "Slug más corto y título limpio sin placeholder [Año]"
+  },
+  {
+    "source": "/accesorios/como-elegir-el-sistema-de-calefaccion-adecuado-para-tu-terrario/",
+    "destination": "/equipamiento/mejores-sistemas-de-calefaccion-para-terrarios-de-reptiles/",
+    "reason": "Canibalización GSC calefacción terrarios"
+  },
+  {
+    "source": "/accesorios/los-mejores-sustratos-para-terrarios-de-reptiles-2/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Eliminar sufijo -2 indexado en GSC (72 imp.) y absorber duplicados"
+  },
+  {
+    "source": "/accesorios/como-elegir-el-mejor-sistema-de-ventilacion-para-tu-terrario/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Canibalización ventilación terrarios"
+  },
+  {
+    "source": "/salud/mejores-practicas-para-la-higiene-en-terrarios-de-reptiles/",
+    "destination": "/salud/",
+    "reason": "Poda hacia hub /salud/"
+  },
+  {
+    "source": "/salud/la-importancia-de-la-iluminacion-uvb-para-la-salud-de-reptiles/",
+    "destination": "/cuidados/la-importancia-de-la-iluminacion-uvb-para-reptiles/",
+    "reason": "Canibalización iluminación UVB"
+  },
+  {
+    "source": "/cuidados/importancia-del-sustrato-en-la-salud-de-los-reptiles/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Canibalización sustratos"
+  },
+  {
+    "source": "/equipamiento/sistemas-de-filtracion-para-terrarios-acuaticos-opciones-y-beneficios/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/equipamiento/mejores-sistemas-de-iluminacion-uvb-para-terrarios-de-reptiles/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/equipamiento/la-importancia-de-un-buen-termometro-en-terrarios/",
+    "destination": "/accesorios/mejores-termometros-terrarios/",
+    "reason": "Canibalización termómetros"
+  },
+  {
+    "source": "/consejos/mejores-practicas-para-la-limpieza-de-terrarios-de-reptiles/",
+    "destination": "/cuidados/rutinas-de-limpieza-para-terrarios-de-reptiles/",
+    "reason": "Canibalización limpieza de terrarios"
+  },
+  {
+    "source": "/consejos/consejos-para-la-ventilacion-adecuada-en-terrarios/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Canibalización ventilación terrarios"
+  },
+  {
+    "source": "/consejos/mejores-practicas-para-la-alimentacion-de-reptiles-en-terrarios/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Canibalización GSC alimentación reptiles"
+  },
+  {
+    "source": "/consejos/mejores-practicas-para-la-limpieza-de-terrarios-de-reptiles-2/",
+    "destination": "/cuidados/rutinas-de-limpieza-para-terrarios-de-reptiles/",
+    "reason": "Canibalización limpieza de terrarios"
+  },
+  {
+    "source": "/cuidados/como-disenar-un-terrario-seguro-para-serpientes/",
+    "destination": "/tipos-de-terrarios/terrarios-para-serpientes-tamano-y-requisitos/",
+    "reason": "Canibalización GSC terrario serpientes"
+  },
+  {
+    "source": "/disenos/construccion-de-terrarios-con-materiales-reciclados/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/resenas/descubre-el-terrario-para-reptiles-reptizoo-el-hogar-ideal-para-tus-mascotas/",
+    "destination": "/resenas/terrario-reptizoo-opiniones/",
+    "reason": "Slug comercial limpio de reseña ReptiZoo (10 imp.)"
+  },
+  {
+    "source": "/resenas/terrario-para-reptiles-winemana-el-mejor-hogar-para-tus-pequenos-animales/",
+    "destination": "/resenas/terrario-winemana-opiniones/",
+    "reason": "Slug comercial limpio de reseña Winemana"
+  },
+  {
+    "source": "/resenas/descubre-el-terrario-para-reptiles-repti-zoo-tu-mejor-opcion-para-el-hogar-de-tus-mascotas-exoticas/",
+    "destination": "/resenas/terrario-reptizoo-opiniones/",
+    "reason": "Duplicado reseña ReptiZoo"
+  },
+  {
+    "source": "/resenas/descubre-el-kit-de-iniciacion-en-reptiles-zilla-terrario-para-reptiles-con-luz-y-calor/",
+    "destination": "/resenas/kit-iniciacion-terrario-zilla-opiniones/",
+    "reason": "Slug comercial limpio de reseña Zilla (8 imp.)"
+  },
+  {
+    "source": "/resenas/descubre-el-terrario-para-reptiles-reptizoo-tanque-pequeno-de-vidrio-de-8-galones/",
+    "destination": "/resenas/terrario-reptizoo-8-galones-opiniones/",
+    "reason": "Slug comercial limpio de reseña ReptiZoo 8 galones"
+  },
+  {
+    "source": "/resenas/terrario-para-reptiles-phailozoo-la-mejor-opcion-para-tus-mascotas/",
+    "destination": "/resenas/terrario-phailozoo-opiniones/",
+    "reason": "Slug comercial limpio de reseña Phailozoo (18 imp.)"
+  },
+  {
+    "source": "/equipamiento/como-instalar-un-sistema-de-filtracion-en-un-terrario-acuatico/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/reproduccion/la-importancia-de-la-hidratacion-en-la-reproduccion-de-reptiles/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/la-importancia-de-un-buen-sistema-de-ventilacion-en-terrarios/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Canibalización ventilación terrarios"
+  },
+  {
+    "source": "/cuidados/la-importancia-del-refugio-en-un-terrario-de-reptiles/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/nutricion/la-importancia-de-la-hidratacion-en-la-dieta-de-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/salud/como-manejar-la-salud-de-reptiles-durante-el-transporte/",
+    "destination": "/salud/",
+    "reason": "Poda hacia hub /salud/"
+  },
+  {
+    "source": "/equipamiento/sistemas-de-calefaccion-bajo-el-sustrato-como-funcionan-22/",
+    "destination": "/equipamiento/calefaccion-bajo-sustrato-terrarios/",
+    "reason": "Eliminar sufijo -22 roto y optimizar slug"
+  },
+  {
+    "source": "/disenos/terrarios-tematicos-ideas-y-ejemplos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/salud/la-importancia-del-ejercicio-para-el-bienestar-de-reptiles/",
+    "destination": "/salud/",
+    "reason": "Poda hacia hub /salud/"
+  },
+  {
+    "source": "/comportamiento/estrategias-para-manejar-el-comportamiento-de-reptiles-juveniles/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/comportamiento/como-manejar-el-comportamiento-de-reptiles-en-cuarentena/",
+    "destination": "/salud/la-importancia-de-la-cuarentena-para-reptiles-nuevos/",
+    "reason": "Canibalización cuarentena"
+  },
+  {
+    "source": "/cuidados/la-importancia-de-la-cuarentena-para-nuevos-reptiles/",
+    "destination": "/salud/la-importancia-de-la-cuarentena-para-reptiles-nuevos/",
+    "reason": "Canibalización cuarentena"
+  },
+  {
+    "source": "/consejos/consejos-para-la-instalacion-de-sistemas-de-riego-en-terrarios/",
+    "destination": "/accesorios/como-instalar-un-sistema-de-riego-automatico-en-un-terrario/",
+    "reason": "Canibalización riego automático"
+  },
+  {
+    "source": "/cuidados/como-mantener-la-higiene-en-un-terrario-acuatico/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/como-elegir-el-mejor-sustrato-para-tu-terrario-de-reptiles/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Canibalización sustratos generales"
+  },
+  {
+    "source": "/salud/la-importancia-de-un-ambiente-libre-de-estres-para-reptiles/",
+    "destination": "/salud/",
+    "reason": "Poda hacia hub /salud/"
+  },
+  {
+    "source": "/comportamiento/estrategias-para-enriquecer-el-ambiente-de-reptiles-arboreos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-la-instalacion-de-sistemas-de-filtracion-en-terrarios-acuaticos/",
+    "destination": "/consejos/",
+    "reason": "Poda hacia hub /consejos/"
+  },
+  {
+    "source": "/disenos/como-hacer-un-terrario-portatil-para-viajes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/como-observar-y-registrar-el-comportamiento-alimentario-de-reptiles/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/cuidados/tecnicas-para-estimular-la-actividad-en-reptiles/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/nutricion/la-importancia-de-la-vitamina-a-en-la-dieta-de-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/la-importancia-de-la-bioseguridad-en-terrarios/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/consejos-para-la-alimentacion-de-reptiles-nocturnos-en-terrarios/",
+    "destination": "/consejos/",
+    "reason": "Poda hacia hub /consejos/"
+  },
+  {
+    "source": "/disenos/como-hacer-un-terrario-con-sistema-de-filtracion/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/disenos/terrarios-de-exterior-construccion-y-mantenimiento/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/accesorios/como-instalar-un-sistema-de-monitoreo-remoto-en-un-terrario/",
+    "destination": "/accesorios/",
+    "reason": "Poda hacia hub /accesorios/"
+  },
+  {
+    "source": "/accesorios/accesorios-imprescindibles-para-terrarios-de-reptiles-acuaticos/",
+    "destination": "/accesorios/",
+    "reason": "Poda hacia hub /accesorios/"
+  },
+  {
+    "source": "/nutricion/como-preparar-comida-viva-para-reptiles-en-terrarios/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/nutricion/como-alimentar-a-reptiles-durante-el-invierno/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/salud/la-importancia-de-un-refugio-adecuado-para-la-salud-de-reptiles/",
+    "destination": "/accesorios/la-importancia-de-los-escondites-en-un-terrario-de-reptiles/",
+    "reason": "Canibalización refugios y escondites"
+  },
+  {
+    "source": "/comportamiento/la-importancia-de-la-ventilacion-en-el-comportamiento-de-reptiles/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/comportamiento/como-observar-el-comportamiento-de-reptiles-durante-el-crecimiento/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/equipamiento/como-instalar-un-sistema-de-control-de-temperatura-y-humedad-en-un-terrario/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-monitoreo-de-temperatura-y-humedad-en-un-terrario/",
+    "reason": "Canibalización monitoreo temperatura y humedad"
+  },
+  {
+    "source": "/equipamiento/sistemas-de-riego-automatico-para-terrarios-deserticos-instalacion-y-mantenimiento/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/equipamiento/mejores-sistemas-de-control-de-temperatura-para-terrarios-de-reptiles/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/reproduccion/tecnicas-para-la-cria-de-reptiles-en-terrarios-comunitarios/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/tecnicas-para-la-cria-de-reptiles-en-terrarios-con-sistema-de-control-de-temperatura/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-la-instalacion-de-sistemas-de-nebulizacion-en-terrarios/",
+    "destination": "/consejos/",
+    "reason": "Poda hacia hub /consejos/"
+  },
+  {
+    "source": "/consejos/como-elegir-el-mejor-sistema-de-iluminacion-led-para-terrarios/",
+    "destination": "/consejos/",
+    "reason": "Poda hacia hub /consejos/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-verano/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-en-espacios-pequenos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-paso-a-paso/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-en-climas-calidos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-explicada-por-veterinarios/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-para-principiantes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-en-clima-tropical/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-en-terrarios-caseros/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/accesorios/decoraciones-naturales-para-habitats-de-camaleones/",
+    "destination": "/accesorios/",
+    "reason": "Poda hacia hub /accesorios/"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-y-como-solucionarlo/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-invierno/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/disenos/como-disenar-una-casa-comoda-para-tu-reptil-domestico-paso-a-paso/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-con-productos-accesibles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-para-iguanas/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-en-departamentos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-con-bajo-presupuesto/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-para-duenos-primerizos/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-en-espacios-pequenos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-para-duenos-primerizos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-durante-todo-el-ano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-durante-la-primavera/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/accesorios/sustratos-ecologicos-para-terrarios-en-clima-calido/",
+    "destination": "/accesorios/",
+    "reason": "Poda hacia hub /accesorios/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-durante-el-invierno/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-explicado-paso-a-paso/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/como-se-reproducen-los-reptiles-domesticos-en-cautiverio-en-interiores/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-segun-su-etapa-de-vida/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-para-duenos-primerizos/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-segun-su-especie/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-sin-experiencia-previa/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-durante-la-noche/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-en-espacios-reducidos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/disenos/como-disenar-una-casa-comoda-para-tu-reptil-domestico-para-camaleones/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-paso-a-paso/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/disenos/como-disenar-una-casa-comoda-para-tu-reptil-domestico-para-geckos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-para-especies-pequenas/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-con-temperatura-controlada/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-para-iguanas/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-con-bajo-presupuesto/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-en-clima-tropical/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-para-camaleones/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/como-se-comporta-un-reptil-domestico-cuando-esta-estresado-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/cuidados-especiales-durante-la-reproduccion-de-reptiles-para-serpientes/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-para-iguanas/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/disenos/como-disenar-una-casa-comoda-para-tu-reptil-domestico-en-terrazas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-con-fuentes-de-calcio-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-ciudades-calidas/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-en-invierno/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-para-principiantes/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-para-geckos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-durante-la-hibernacion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/signos-de-que-tu-reptil-esta-listo-para-reproducirse-sin-experiencia-previa/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-lugares-humedos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-para-serpientes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/signos-de-que-tu-reptil-esta-listo-para-reproducirse-paso-a-paso/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/sintomas-de-ansiedad-en-reptiles-domesticos-explicado-por-veterinarios/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/como-disenar-una-casa-comoda-para-tu-reptil-domestico-duraderas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-alimentos-son-recomendados-para-reptiles-domesticos-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-paso-a-paso/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-sin-afectar-la-salud-del-reptil/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/signos-de-que-tu-reptil-esta-listo-para-reproducirse-para-serpientes/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-explicados-por-expertos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-recomendado-por-veterinarios/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-en-zonas-urbanas/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-sin-gastar-mucho-dinero/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-paso-a-paso/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/signos-de-que-tu-reptil-esta-listo-para-reproducirse-en-verano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/signos-de-que-tu-reptil-esta-listo-para-reproducirse-en-interiores/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-en-exteriores/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/sintomas-de-ansiedad-en-reptiles-domesticos-durante-el-dia/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-espacios-reducidos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/como-preparar-un-ambiente-adecuado-para-reptiles-en-etapa-reproductiva-en-clima-tropical/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/como-preparar-un-ambiente-adecuado-para-reptiles-en-etapa-reproductiva-en-terrarios-caseros/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-segun-veterinarios/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-con-productos-naturales/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-segun-su-etapa-de-vida/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/sintomas-de-ansiedad-en-reptiles-domesticos-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/materiales-recomendados-para-casas-de-reptiles-en-interiores-adaptadas-a-reptiles-grandes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-sin-afectar-su-digestion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-preparar-un-ambiente-adecuado-para-reptiles-en-etapa-reproductiva-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-con-estetica-natural/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-para-reptiles-de-gran-tamano/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-preparar-un-ambiente-adecuado-para-reptiles-en-etapa-reproductiva-con-bajo-presupuesto/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/sintomas-de-ansiedad-en-reptiles-domesticos-por-edad/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-con-productos-naturales/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-adaptado-a-reptiles-grandes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/sintomas-de-ansiedad-en-reptiles-domesticos-en-epoca-de-muda/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-con-productos-caseros/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/disenos/materiales-recomendados-para-casas-de-reptiles-en-interiores-para-serpientes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-para-duenos-primerizos/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-con-sensores-inteligentes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-hambre-consejos-de-expertos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/materiales-recomendados-para-casas-de-reptiles-en-interiores-en-terrazas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-con-fuentes-de-calcio-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-en-cautiverio/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-sin-experiencia-previa/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-en-epoca-de-muda/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-sin-cometer-errores/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-sin-complicaciones/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/disenos/materiales-recomendados-para-casas-de-reptiles-en-interiores-en-jardines/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-en-terrarios-caseros/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-para-iguanas/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-durante-la-hibernacion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/equipamiento-basico-para-casas-de-reptiles-domesticos-segun-normas-de-bienestar-animal/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-con-incubadora-artificial/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-en-climas-frios/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/disenos/materiales-recomendados-para-casas-de-reptiles-en-interiores-duraderas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/dieta-ideal-para-reptiles-herbivoros-en-casa-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-cuando-estan-estresados/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-paso-a-paso/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/como-alimentar-a-un-reptil-carnivoro-de-forma-segura-paso-a-paso/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-durante-la-primavera/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-hambre-desde-casa/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-en-verano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/reproduccion-de-iguanas-domesticas-paso-a-paso-en-interiores/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-cuando-estan-enfermos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-para-principiantes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/disenos/donde-comprar-casas-de-reptiles-seguras-y-duraderas-para-principiantes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-sin-experiencia-previa/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-con-bajo-presupuesto/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-con-suplementos-naturales/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/ciclo-reproductivo-de-reptiles-en-terrarios-para-iguanas/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-en-climas-humedos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-hambre-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-explicados-por-expertos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-para-tortugas/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-segun-expertos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-hambre-por-edad/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-en-espacios-reducidos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/como-alimentar-a-un-reptil-carnivoro-de-forma-segura-para-reptiles-de-gran-tamano/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-para-duenos-primerizos/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Maestro ganador cluster gravidez (2 clics, 18 imp.)"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-cautiverio/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-para-iguanas/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-sin-experiencia-previa/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-segun-expertos/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-en-ambientes-humedos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-para-camaleones/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/como-actuan-los-reptiles-al-estar-enfermos-en-climas-calidos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-paso-a-paso/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-clima-tropical/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-terrarios-caseros/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-con-temperatura-controlada/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-para-iguanas/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-para-geckos/",
+    "destination": "/cuidados/alimentacion-adecuada-para-reptiles-en-terrarios/",
+    "reason": "Clones programáticos alimentación"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-para-iguanas/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/como-actuan-los-reptiles-al-estar-enfermos-y-como-solucionarlo/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-para-serpientes/",
+    "destination": "/reproduccion/como-saber-si-una-serpiente-esta-gravida/",
+    "reason": "Maestro ganador gravidez serpientes (1 clic, 47 imp., pos. 6.9)"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-para-camaleones/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-con-incubadora-artificial/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-para-reptiles-mayores/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-con-bajo-presupuesto/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-para-geckos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-explicada-por-veterinarios/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-durante-todo-el-ano/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/consejos/consejos-para-alimentar-correctamente-a-un-reptil-domestico-para-camaleones/",
+    "destination": "/cuidados/la-rutina-de-alimentacion-de-un-camaleon-en-terrario/",
+    "reason": "Canibalización GSC comida camaleón"
+  },
+  {
+    "source": "/comportamiento/como-actuan-los-reptiles-al-estar-enfermos-para-duenos-primerizos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-durante-la-primavera/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-invierno/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-para-serpientes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-verano/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/comportamiento/como-actuan-los-reptiles-al-estar-enfermos-desde-casa/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/como-saber-si-una-hembra-reptil-esta-embarazada-en-interiores/",
+    "destination": "/reproduccion/como-saber-si-un-reptil-esta-gravida/",
+    "reason": "Consolidación cluster gravidez"
+  },
+  {
+    "source": "/disenos/donde-comprar-casas-de-reptiles-seguras-y-duraderas-duraderas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-con-iluminacion-artificial/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-en-verano/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-sin-afectar-la-salud-del-reptil/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-paso-a-paso/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/disenos/como-armar-una-casa-para-tu-reptil-desde-cero-con-bajo-presupuesto/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/incubacion-de-huevos-de-reptiles-en-casa-en-terrarios-caseros/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-recomendado-por-veterinarios/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-en-zonas-urbanas/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-en-invierno/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/reproduccion/incubacion-de-huevos-de-reptiles-en-casa-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-con-dieta-balanceada/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-para-duenos-primerizos/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/incubacion-de-huevos-de-reptiles-en-casa-durante-todo-el-ano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-para-duenos-primerizos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-en-exteriores/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/reproduccion/incubacion-de-huevos-de-reptiles-en-casa-en-invierno/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/como-actuan-los-reptiles-al-estar-enfermos-en-epoca-de-muda/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-sin-errores/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/incubacion-de-huevos-de-reptiles-en-casa-en-verano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-con-bajo-presupuesto/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/como-cuidar-a-un-reptil-domestico-desde-cero-con-poco-tiempo-disponible/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-con-productos-naturales/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-consejos-de-expertos/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-segun-su-especie/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/reproduccion/diferencias-entre-machos-y-hembras-en-reptiles-domesticos-paso-a-paso/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-en-climas-calidos/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-con-estetica-natural/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-explicado-por-veterinarios/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Maestro ganador manipulación reptiles (1 clic, pos. 7.0)"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-y-como-solucionarlo/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/reproduccion/diferencias-entre-machos-y-hembras-en-reptiles-domesticos-para-serpientes/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-para-especies-pequenas/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-con-bajo-presupuesto/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-adaptado-a-reptiles-grandes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-segun-su-especie/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/disenos/como-armar-una-casa-para-tu-reptil-desde-cero-para-tortugas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-en-espacios-pequenos/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/disenos/como-armar-una-casa-para-tu-reptil-desde-cero-para-serpientes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-con-sensores-inteligentes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-para-duenos-primerizos/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-en-ciudades-calidas/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-desde-casa/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-en-invierno/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-sin-complicaciones/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-explicado-paso-a-paso/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-en-cautiverio/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-durante-el-dia/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-durante-la-hibernacion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-en-lugares-humedos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/equipamiento/que-necesita-una-casa-de-reptil-para-estar-bien-equipada-segun-normas-de-bienestar-animal/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-durante-la-noche/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-segun-especie/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-con-temperatura-controlada/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-para-iguanas/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/disenos/como-armar-una-casa-para-tu-reptil-desde-cero-duraderas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/nutricion-balanceada-para-iguanas-domesticas-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-para-serpientes/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-y-su-adaptacion/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/disenos/casas-de-reptiles-hechas-en-casa-guia-paso-a-paso-en-climas-calidos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-con-incubadora-artificial/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-explicados-por-expertos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Maestro ganador cuidados básicos hogar (absorbe 20 clones canibalizados)"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-en-terrarios-grandes/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/disenos/casas-de-reptiles-hechas-en-casa-guia-paso-a-paso-con-bajo-presupuesto/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-con-bajo-presupuesto/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/como-elegir-el-mejor-equipamiento-para-tu-terrario-de-reptil-para-principiantes/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-durante-todo-el-ano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-por-edad/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/reproduccion/como-cuidar-huevos-de-reptiles-recien-puestos-en-invierno/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-en-epoca-de-muda/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-paso-a-paso/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/comportamiento/reacciones-comunes-de-los-reptiles-al-ser-manipulados-con-alimentacion-especial/",
+    "destination": "/comportamiento/como-manipular-reptiles-sin-estres/",
+    "reason": "Consolidación cluster manipulación"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-consejos-de-expertos/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/nutricion/suplementos-esenciales-en-la-dieta-de-reptiles-en-casa-en-clima-tropical/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-en-climas-calidos/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-en-espacios-reducidos/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-explicado-por-veterinarios/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/equipamiento/como-elegir-el-mejor-equipamiento-para-tu-terrario-de-reptil-segun-expertos/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-y-como-solucionarlo/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/reproduccion/errores-comunes-durante-la-reproduccion-de-reptiles-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-segun-su-especie/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Maestro ganador excavación sustrato (1 clic, 45 imp., pos. 7.2)"
+  },
+  {
+    "source": "/equipamiento/como-elegir-el-mejor-equipamiento-para-tu-terrario-de-reptil-en-espacios-reducidos/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-en-espacios-pequenos/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-para-duenos-primerizos/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/disenos/casas-de-reptiles-hechas-en-casa-guia-paso-a-paso-para-geckos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/cuidados/que-hacer-si-tu-reptil-domestico-se-enferma-paso-a-paso/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-desde-casa/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-con-productos-caseros/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/reproduccion/como-estimular-la-reproduccion-en-reptiles-mascota-en-cautiverio/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-explicado-paso-a-paso/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/disenos/casas-de-reptiles-hechas-en-casa-guia-paso-a-paso-para-serpientes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/equipamiento/como-elegir-el-mejor-equipamiento-para-tu-terrario-de-reptil-para-iguanas/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-durante-el-dia/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/reproduccion/como-estimular-la-reproduccion-en-reptiles-mascota-paso-a-paso/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-durante-la-noche/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/consejos/como-cuidar-a-un-reptil-en-casa-paso-a-paso-sin-cometer-errores/",
+    "destination": "/cuidados/como-cuidar-un-reptil-en-casa/",
+    "reason": "Consolidación 20 clones cuidados básicos"
+  },
+  {
+    "source": "/cuidados/que-hacer-si-tu-reptil-domestico-se-enferma-sin-gastar-mucho-dinero/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/reproduccion/como-estimular-la-reproduccion-en-reptiles-mascota-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/como-estimular-la-reproduccion-en-reptiles-mascota-con-incubadora-artificial/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-y-su-adaptacion/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/comportamiento/por-que-mi-reptil-escarba-constantemente-en-el-sustrato-en-terrarios-grandes/",
+    "destination": "/comportamiento/por-que-mi-reptil-escarba-sustrato/",
+    "reason": "Consolidación cluster excavación"
+  },
+  {
+    "source": "/cuidados/que-hacer-si-tu-reptil-domestico-se-enferma-con-iluminacion-artificial/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-con-bajo-presupuesto/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-con-bajo-presupuesto/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/nutricion/guia-completa-de-alimentacion-para-geckos-leopardo-con-alimentos-naturales/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Clones programáticos alimentación gecko"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-explicada-por-veterinarios/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-durante-todo-el-ano/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-durante-la-primavera/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-en-invierno/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-en-verano/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Maestro ganador gestación reptiles (2 clics, limpiar fuga Título SEO)"
+  },
+  {
+    "source": "/comportamiento/que-significa-cuando-mi-reptil-bosteza-en-epoca-de-muda/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/guia-completa-de-alimentacion-para-geckos-leopardo-con-fuentes-de-calcio-naturales/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Clones programáticos alimentación gecko"
+  },
+  {
+    "source": "/reproduccion/cuanto-tiempo-tarda-la-gestacion-en-reptiles-domesticos-en-interiores/",
+    "destination": "/reproduccion/tiempo-gestacion-puesta-reptiles/",
+    "reason": "Consolidación cluster gestación"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-en-ciudades-calidas/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/como-actuar-cuando-nacen-crias-de-reptiles-en-casa-para-duenos-primerizos/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/que-significa-cuando-mi-reptil-bosteza-con-alimentacion-especial/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/guia-completa-de-alimentacion-para-geckos-leopardo-en-invierno/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Clones programáticos alimentación gecko"
+  },
+  {
+    "source": "/reproduccion/como-actuar-cuando-nacen-crias-de-reptiles-en-casa-en-cautiverio/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/nutricion/guia-completa-de-alimentacion-para-geckos-leopardo-en-verano/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Clones programáticos alimentación gecko"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-en-climas-calidos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/guia-completa-de-alimentacion-para-geckos-leopardo-durante-la-hibernacion/",
+    "destination": "/nutricion/como-alimentar-a-un-gecko-leopardo-en-un-terrario/",
+    "reason": "Clones programáticos alimentación gecko"
+  },
+  {
+    "source": "/equipamiento/lamparas-ideales-para-casas-de-reptiles-en-interiores-sin-afectar-la-salud-del-reptil/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-segun-su-especie/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-paso-a-paso/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-explicados-por-expertos/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-en-espacios-pequenos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-con-bajo-presupuesto/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-explicada-por-veterinarios/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-para-principiantes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-desde-casa/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-paso-a-paso/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-para-duenos-primerizos/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Maestro ganador huevos no eclosionan (46 imp., pos. 5.3)"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-cautiverio/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-paso-a-paso/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-sin-experiencia-previa/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-segun-expertos/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-paso-a-paso/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-clima-tropical/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-terrarios-caseros/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-con-temperatura-controlada/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-para-iguanas/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-en-espacios-reducidos/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-para-serpientes/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-para-departamentos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-para-camaleones/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-en-departamentos/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-con-incubadora-artificial/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-con-bajo-presupuesto/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-explicada-por-veterinarios/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-adaptadas-a-reptiles-grandes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-sin-afectar-su-digestion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-durante-todo-el-ano/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-durante-la-primavera/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/comportamiento/el-comportamiento-de-los-reptiles-cuando-tienen-frio-por-edad/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-para-reptiles-de-gran-tamano/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-invierno/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-verano/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/reproduccion/que-hacer-si-los-huevos-de-reptiles-no-eclosionan-en-interiores/",
+    "destination": "/reproduccion/huevos-reptiles-no-eclosionan-causas/",
+    "reason": "Consolidación cluster huevos no eclosionan"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-para-geckos/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-con-alimentos-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/reproduccion/fertilizacion-en-reptiles-conceptos-basicos-sin-experiencia-previa/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-con-productos-caseros/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-consejos-de-expertos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-para-serpientes/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/reproduccion/fertilizacion-en-reptiles-conceptos-basicos-paso-a-paso/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/equipamiento/lamparas-ideales-para-casas-de-reptiles-en-interiores-con-sensores-inteligentes/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-en-climas-calidos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/como-elegir-el-tamano-adecuado-para-la-casa-de-tu-reptil-en-terrazas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-explicado-por-veterinarios/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-sin-cometer-errores/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/fertilizacion-en-reptiles-conceptos-basicos-para-camaleones/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-y-como-solucionarlo/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-segun-su-especie/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/reproduccion/fertilizacion-en-reptiles-conceptos-basicos-explicada-por-veterinarios/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/reproduccion/fertilizacion-en-reptiles-conceptos-basicos-durante-todo-el-ano/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-en-espacios-pequenos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-segun-especie/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-en-climas-frios/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-para-duenos-primerizos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/nutricion/que-frutas-pueden-comer-los-reptiles-en-casa-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-desde-casa/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-explicado-paso-a-paso/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-cuando-estan-enfermos/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-durante-el-dia/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-durante-la-noche/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-paso-a-paso/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-con-suplementos-naturales/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-y-su-adaptacion/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-en-terrarios-grandes/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-por-edad/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-para-tortugas/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/reproduccion/reproduccion-controlada-de-reptiles-en-casa-en-interiores/",
+    "destination": "/reproduccion/",
+    "reason": "Poda hacia hub /reproduccion/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-en-epoca-de-muda/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/ventilacion-ideal-en-casas-para-reptiles-domesticos-con-buena-ventilacion/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/mi-reptil-no-se-mueve-causas-posibles-con-alimentacion-especial/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/equipamiento/termometros-recomendados-para-casas-de-reptiles-domesticos-en-espacios-reducidos/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-consejos-de-expertos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-para-iguanas/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-en-climas-calidos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-segun-veterinarios/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-explicado-por-veterinarios/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/ventilacion-ideal-en-casas-para-reptiles-domesticos-para-tortugas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-y-como-solucionarlo/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-para-geckos/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Maestro ganador anorexia en geckos (1 clic, 8 imp.)"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-segun-su-especie/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/ventilacion-ideal-en-casas-para-reptiles-domesticos-en-terrazas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-en-espacios-pequenos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-con-productos-naturales/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-para-duenos-primerizos/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/que-hacer-si-tu-reptil-no-quiere-comer-para-camaleones/",
+    "destination": "/consejos/que-hacer-si-mi-gecko-no-quiere-comer/",
+    "reason": "Consolidación cluster reptil no come"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-desde-casa/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-explicado-paso-a-paso/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-durante-el-dia/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-verano/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-durante-la-noche/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-en-climas-calidos/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-paso-a-paso/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-con-bajo-presupuesto/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-explicada-por-veterinarios/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-y-su-adaptacion/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-principiantes/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-invierno/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-en-terrarios-grandes/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-paso-a-paso/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-con-productos-accesibles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-por-edad/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Maestro ganador reptiles quietos/letargo (1 clic, limpiar fuga Título SEO)"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-segun-expertos/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-para-duenos-primerizos/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-en-epoca-de-muda/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-con-materiales-ecologicos/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-para-duenos-primerizos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/es-normal-que-los-reptiles-se-queden-quietos-mucho-tiempo-con-alimentacion-especial/",
+    "destination": "/comportamiento/por-que-mi-reptil-no-se-mueve/",
+    "reason": "Consolidación cluster reptil quieto/letargo"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-sin-experiencia-previa/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-sin-errores/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-consejos-de-expertos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-departamentos/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-sin-experiencia-previa/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/equipamiento/termometros-recomendados-para-casas-de-reptiles-domesticos-con-productos-naturales/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-en-climas-calidos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-con-buena-ventilacion/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-segun-su-especie/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-adaptadas-a-reptiles-grandes/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-sin-afectar-su-digestion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-camaleones/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-geckos/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-para-especies-pequenas/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-con-bajo-presupuesto/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/equipamiento/termometros-recomendados-para-casas-de-reptiles-domesticos-adaptado-a-reptiles-grandes/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-en-espacios-pequenos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-tortugas/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-con-alimentos-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-para-duenos-primerizos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-para-serpientes/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-en-terrazas/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-con-fuentes-de-calcio-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-ciudades-calidas/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-en-interiores/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-en-jardines/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-en-verano/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-sin-riesgos-de-escapes/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-lugares-humedos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-con-estilo-natural/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-segun-especie/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/que-tipo-de-sustrato-es-mejor-para-casas-de-reptiles-duraderas/",
+    "destination": "/accesorios/mejores-sustratos-terrarios-reptiles/",
+    "reason": "Clones programáticos sustrato"
+  },
+  {
+    "source": "/nutricion/alimentos-prohibidos-para-reptiles-mascota-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-para-reptiles-mayores/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-paso-a-paso/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-explicados-por-expertos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/por-que-algunos-reptiles-trepan-constantemente-con-alimentacion-especial/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-con-iluminacion-artificial/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-paso-a-paso/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-para-duenos-primerizos/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-sin-errores/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-espacios-reducidos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/la-importancia-del-comportamiento-de-caza-en-reptiles-domesticos-en-espacios-pequenos/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-para-reptiles-de-gran-tamano/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/cuidados/tiempo-de-vida-de-los-reptiles-domesticos-segun-su-especie-con-poco-tiempo-disponible/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/disenos/como-decorar-la-casa-de-un-reptil-sin-riesgos-para-tortugas/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-con-productos-caseros/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/equipamiento/decoraciones-seguras-para-el-hogar-de-tu-reptil-para-iguanas/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-sin-cometer-errores/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/comportamiento/la-importancia-del-comportamiento-de-caza-en-reptiles-domesticos-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-durante-la-hibernacion/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-segun-especie/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-en-climas-frios/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/nutricion/frecuencia-ideal-de-alimentacion-en-reptiles-domesticos-recomendada-por-expertos-en-reptiles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/comportamiento/la-importancia-del-comportamiento-de-caza-en-reptiles-domesticos-con-alimentacion-especial/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-cuando-estan-enfermos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/cuidados/guia-completa-para-la-alimentacion-saludable-de-reptiles-durante-el-invierno/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-con-suplementos-naturales/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/equipamiento/decoraciones-seguras-para-el-hogar-de-tu-reptil-en-exteriores/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-para-tortugas/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-para-iguanas/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/cuidados/guia-completa-para-la-alimentacion-saludable-de-reptiles-para-principiantes/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/equipamiento/decoraciones-seguras-para-el-hogar-de-tu-reptil-adaptado-a-reptiles-grandes/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/nutricion/como-alimentar-a-un-reptil-bebe-correctamente-con-alimentos-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-para-geckos/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/cuidados/guia-completa-para-la-alimentacion-saludable-de-reptiles-paso-a-paso/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/consejos/consejos-para-mantener-la-temperatura-ideal-del-terrario-para-camaleones/",
+    "destination": "/consejos/como-mantener-la-temperatura-en-un-terrario-de-reptiles/",
+    "reason": "Consolidación clones temperatura terrario"
+  },
+  {
+    "source": "/equipamiento/decoraciones-seguras-para-el-hogar-de-tu-reptil-segun-normas-de-bienestar-animal/",
+    "destination": "/equipamiento/",
+    "reason": "Poda hacia hub /equipamiento/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-paso-a-paso/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/disenos/como-mantener-limpia-la-casa-de-tu-reptil-con-bajo-presupuesto/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/nutricion/nutricion-para-reptiles-durante-la-muda-de-piel-explicada-por-veterinarios/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-para-principiantes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/nutricion-para-reptiles-durante-la-muda-de-piel-con-productos-accesibles/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-con-bajo-presupuesto/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-en-climas-humedos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-segun-expertos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-en-espacios-reducidos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/comportamiento/como-influye-la-iluminacion-en-el-comportamiento-reptiliano-y-su-adaptacion/",
+    "destination": "/comportamiento/",
+    "reason": "Poda hacia hub /comportamiento/"
+  },
+  {
+    "source": "/disenos/como-mantener-limpia-la-casa-de-tu-reptil-para-camaleones/",
+    "destination": "/disenos/",
+    "reason": "Poda hacia hub /disenos/"
+  },
+  {
+    "source": "/consejos/errores-comunes-al-cuidar-un-reptil-en-casa-con-bajo-presupuesto/",
+    "destination": "/consejos/",
+    "reason": "Poda hacia hub /consejos/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-para-camaleones/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/nutricion/nutricion-para-reptiles-durante-la-muda-de-piel-con-alimentos-naturales/",
+    "destination": "/nutricion/",
+    "reason": "Poda hacia hub /nutricion/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-para-iguanas/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-para-geckos/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-para-serpientes/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-sin-afectar-la-salud-del-reptil/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  },
+  {
+    "source": "/cuidados/guia-completa-para-la-alimentacion-saludable-de-reptiles-explicados-por-expertos/",
+    "destination": "/cuidados/",
+    "reason": "Poda hacia hub /cuidados/"
+  },
+  {
+    "source": "/equipamiento/accesorios-que-no-pueden-faltar-en-casas-de-reptiles-recomendado-por-veterinarios/",
+    "destination": "/equipamiento/como-instalar-un-sistema-de-ventilacion-en-un-terrario/",
+    "reason": "Consolidación clones equipamiento básico"
+  }
+]

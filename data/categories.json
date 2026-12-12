@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "tipos-de-terrarios",
+    "name": "Tipos de Terrarios",
+    "short": "Desérticos, tropicales, verticales, PVC, vidrio y por especie",
+    "intro": "Guías técnicas de dimensiones mínimas, materiales (PVC, cristal, malla) y arquitectura de recintos según el bioma y cada especie de reptil.",
+    "order": 1,
+    "color": "emerald",
+    "icon": "terrarium"
+  },
+  {
+    "slug": "equipamiento",
+    "name": "Equipamiento y Clima",
+    "short": "Iluminación UVB T5, termostatos PID, calefacción y lluvia automática",
+    "intro": "Ingeniería climática para terrarios: lámparas UVB según Zona de Ferguson, calefacción DHP y cerámica, termostatos dimming y nebulización.",
+    "order": 2,
+    "color": "amber",
+    "icon": "thermostat"
+  },
+  {
+    "slug": "accesorios",
+    "name": "Accesorios y Sustratos",
+    "short": "Sustratos seguros, refugios térmicos, termómetros y decoración",
+    "intro": "Selección segura de sustratos sin riesgo de impactación, cuevas húmedas, fondos 3D, lianas, pinzas y accesorios esenciales para cada hábitat.",
+    "order": 3,
+    "color": "terracotta",
+    "icon": "substrate"
+  },
+  {
+    "slug": "resenas",
+    "name": "Reseñas y Comparativas",
+    "short": "Análisis reales de Exo Terra, Arcadia, Zoo Med, ReptiZoo y Habistat",
+    "intro": "Comparativas independientes y pruebas técnicas de terrarios, iluminación, termostatos y kits de las principales marcas de herpetología.",
+    "order": 4,
+    "color": "emerald",
+    "icon": "star"
+  },
+  {
+    "slug": "disenos",
+    "name": "Diseños y Bioactivos",
+    "short": "Montajes bioactivos, drenaje, microfauna, plantas vivas y bricolaje",
+    "intro": "Cómo diseñar y construir ecosistemas autosostenibles con capas de drenaje, isópodos, colémbolos, plantas seguras y sellado profesional.",
+    "order": 5,
+    "color": "lime",
+    "icon": "leaf"
+  },
+  {
+    "slug": "cuidados",
+    "name": "Cuidados por Especie",
+    "short": "Fichas técnicas de parámetros, gradiente térmico, muda y brumación",
+    "intro": "Fichas maestras actualizadas con temperaturas diurnas y nocturnas, humedad relativa, fotoperiodo y rutinas diarias por especie.",
+    "order": 6,
+    "color": "emerald",
+    "icon": "care"
+  },
+  {
+    "slug": "nutricion",
+    "name": "Nutrición y Suplementos",
+    "short": "Insectos vivos, vegetales, calcio + D3, gut-loading y ratios Ca:P",
+    "intro": "Protocolos de alimentación por especie y edad, suplementación de calcio con y sin D3, multivitamínicos y manejo seguro de presas.",
+    "order": 7,
+    "color": "lime",
+    "icon": "food"
+  },
+  {
+    "slug": "salud",
+    "name": "Salud y Prevención",
+    "short": "Prevención de EMO, cuarentena, retención de muda y bioseguridad",
+    "intro": "Guías preventivas sobre enfermedades metabólicas, infecciones respiratorias, cuarentena de ejemplares nuevos e higiene del recinto.",
+    "order": 8,
+    "color": "terracotta",
+    "icon": "health"
+  },
+  {
+    "slug": "comportamiento",
+    "name": "Comportamiento",
+    "short": "Termorregulación, lenguaje corporal, estrés y manejo respetuoso",
+    "intro": "Interpretación clínica y etológica de la conducta de reptiles en cautiverio: letargo, excavación, señales de estrés y socialización.",
+    "order": 9,
+    "color": "amber",
+    "icon": "behavior"
+  },
+  {
+    "slug": "reproduccion",
+    "name": "Reproducción e Incubación",
+    "short": "Sexado, gestación, cajas de puesta, sustratos e incubadoras",
+    "intro": "Guías técnicas sobre ciclo reproductivo, detección de gravidez, incubación controlada por temperatura (TSD) y cuidado de neonatos.",
+    "order": 10,
+    "color": "emerald",
+    "icon": "egg"
+  },
+  {
+    "slug": "consejos",
+    "name": "Consejos Prácticos",
+    "short": "Ahorro energético, cortes de luz, viajes, mudanzas y mantenimiento",
+    "intro": "Soluciones prácticas para emergencias térmicas, mantenimiento económico, vacaciones, transporte seguro y errores comunes.",
+    "order": 11,
+    "color": "amber",
+    "icon": "bulb"
+  }
+]
